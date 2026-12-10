@@ -1,16 +1,16 @@
 # Hi There! 👋 I'm DiTX!
 
-### A passionate fullstack developer from Manggeray
+### A passionate fullstack developer from Ngawi
 
-🔭 I'm currently working on [DitHack!](https://github.com/AdithyaWijaya/DitHack)
+🔭 I'm currently working on [DXv2tools](https://github.com/xDiTX4GT/DXv2Tools)
 
 🌱 I'm currently learning **Competitive Programming**
 
-👯 I'm looking to collaborate on [DiTXTools](https://github.com/AdithyaWijaya/DiTXTools)
+👯 I'm looking to collaborate on [DiTX-Portfolio](https://github.com/xDiTX4GT/DiTX-Portfolio)
 
-🤝 I'm looking for help with [DiTX-Portfolio](https://github.com/AdithyaWijaya/DiTX-Portfolio)
+🤝 I'm looking for help with [Dv4Hack](https://github.com/xDiTX4GT/Dv4Hack-Backend-Rust)
 
-👨‍💻 All of my projects are available at [https://xditt4gt.vercel.app](https://xditt4gt.vercel.app)
+👨‍💻 All of my projects are available at [xditt4gt.vercel.app](https://xditt4gt.vercel.app)
 
 💬 Ask me about **Web Development, Programming, or anything**
 
@@ -31,11 +31,11 @@
 
 ## 🚀 Featured Projects
 
-[![DitHack](https://github-readme-stats.vercel.app/api/pin/?username=AdithyaWijaya&repo=DitHack&theme=react&border_radius=10)](https://github.com/AdithyaWijaya/DitHack)
+[![Dv4Hack](https://github-readme-stats.vercel.app/api/pin/?username=xDiTX4GT&repo=Dv4Hack&theme=react&border_radius=10)](https://github.com/xDiTX4GT/Dv4Hack)
 
-[![DiTXTools](https://github-readme-stats.vercel.app/api/pin/?username=AdithyaWijaya&repo=DiTXTools&theme=react&border_radius=10)](https://github.com/AdithyaWijaya/DiTXTools)
+[![DXv2Tools](https://github-readme-stats.vercel.app/api/pin/?username=xDiTX4GT&repo=DXv2Tools&theme=react&border_radius=10)](https://github.com/xDiTX4GT/DXv2Tools)
 
-[![DiTX-Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=AdithyaWijaya&repo=DiTX-Portfolio&theme=react&border_radius=10)](https://github.com/AdithyaWijaya/DiTX-Portfolio)
+[![DiTX-Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=xDiTX4GT&repo=DiTX-Portfolio&theme=react&border_radius=10)](https://github.com/xDiTX4GT/DiTX-Portfolio)
 
 ## ⚡ Stats
 
