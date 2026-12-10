@@ -24,7 +24,7 @@
 
 ## ⚒️ Stacks
 
-![Skills](https://skillicons.dev/icons?i=c,cs,cpp,py,js,ts,php)
+![Skills](https://skillicons.dev/icons?i=rust,c,cs,cpp,py,js,ts,php)
 ![Skills](https://skillicons.dev/icons?i=html,css,vite,react,tailwind,nodejs,dotnet)
 ![Skills](https://skillicons.dev/icons?i=laravel,docker,git,github,postgresql,mysql,supabase)
 ![Skills](https://skillicons.dev/icons?i=figma,aws,vercel,vscode,windows,linux,apple)
