@@ -16,7 +16,7 @@
 
 📫 How to reach me: **xditt4gt@gamil.com**
 
-⚡ Fun fact: **I love her and problem solving!**
+⚡ Fun fact: **I love n and problem solving!**
 
 ## 🌐 Socials
 
