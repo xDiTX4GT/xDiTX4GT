@@ -14,7 +14,7 @@
 
 💬 Ask me about **Web Development, Programming, or anything**
 
-📫 How to reach me: **xditt4gt@gamil.com**
+📫 How to reach me: **xditx4gt@walmart.com**
 
 ⚡ Fun fact: **I love n and problem solving!**
 
