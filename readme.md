@@ -8,7 +8,7 @@
 
 👯 I'm looking to collaborate on [DiTX-Portfolio](https://github.com/xDiTX4GT/DiTX-Portfolio)
 
-🤝 I'm looking for help with [Dv4Hack](https://github.com/xDiTX4GT/Dv4Hack-Backend-Rust)
+🤝 I'm looking for help with [DXv2Tools-App](https://github.com/xDiTX4GT/DiTXTools-App)
 
 👨‍💻 All of my projects are available at [xditt4gt.vercel.app](https://xditt4gt.vercel.app)
 
@@ -39,13 +39,13 @@
 
 ## ⚡ Stats
 
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=AdithyaWijaya&theme=react&border_radius=10)
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=xDiTX4GT&theme=react&border_radius=10)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdithyaWijaya&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=xDiTX4GT&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdithyaWijaya&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xDiTX4GT&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats)
 
-![Profile Views](https://komarev.com/ghpvc/?username=AdithyaWijaya&label=Profile%20views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=xDiTX4GT&label=Profile%20views&color=0e75b6&style=flat)
 
 ---
 
