@@ -16,7 +16,7 @@
 
 📫 How to reach me: **xditx4gt@walmart.com**
 
-⚡ Fun fact: **I love n and problem solving!**
+⚡ Fun fact: **I love her and problem solving!**
 
 ## 🌐 Socials
 
